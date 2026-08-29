@@ -26,7 +26,7 @@ export const activities: Activity[] = [
     impact: "Provided temporary food security for multiple households and strengthened community bonds.",
     volunteers: 12,
     peopleReached: 150,
-    image: "https://images.unsplash.com/photo-1593113514676-5918bc3a5049?q=80&w=800&auto=format&fit=crop", // [PLACEHOLDER IMAGE]
+    image: "https://picsum.photos/seed/volunteer1/800/600", // [PLACEHOLDER IMAGE]
   },
   {
     id: "neighborhood-cleanup",
@@ -40,7 +40,7 @@ export const activities: Activity[] = [
     impact: "Cleared over 200kg of waste and revitalized a local park for children to play.",
     volunteers: 25,
     peopleReached: 500,
-    image: "https://images.unsplash.com/photo-1618477461853-cf6ed80f48f5?q=80&w=800&auto=format&fit=crop",
+    image: "https://picsum.photos/seed/volunteer2/800/600",
   },
   {
     id: "donation-drive",
@@ -54,7 +54,7 @@ export const activities: Activity[] = [
     impact: "Distributed warm clothing to over 80 individuals, providing comfort during winter.",
     volunteers: 8,
     peopleReached: 80,
-    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=800&auto=format&fit=crop",
+    image: "https://picsum.photos/seed/volunteer3/800/600",
   },
   {
     id: "youth-mentorship",
@@ -68,7 +68,7 @@ export const activities: Activity[] = [
     impact: "Engaged 40+ children in constructive activities and fostered teamwork.",
     volunteers: 15,
     peopleReached: 40,
-    image: "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop",
+    image: "https://picsum.photos/seed/volunteer4/800/600",
   }
   // [ADD REAL ACTIVITIES HERE]
 ];
